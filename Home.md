@@ -1,4 +1,4 @@
-Astra - Legal Documentation
+### Astra - Legal Documentation
 
 [Disclaimer](wiki/Disclaimer)
 
