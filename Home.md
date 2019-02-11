@@ -1,4 +1,4 @@
-Welcome to the Astra wiki!
+Astra - Legal Documentation
 
 [Disclaimer](wiki/Disclaimer)
 
@@ -6,4 +6,4 @@ Welcome to the Astra wiki!
 
 [Privacy Policy](wiki/Privacy-Policy)
 
-[Disclaimer](wiki/Disclaimer)
+[Terms & Conditions](wiki/Terms-&-Conditions)
