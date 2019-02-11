@@ -4,6 +4,6 @@ Welcome to the Astra wiki!
 
 [End User License Agreement](wiki/End-User-License-Agreement)
 
-[Disclaimer](wiki/Disclaimer)
+[Privacy Policy](wiki/Privacy-Policy)
 
 [Disclaimer](wiki/Disclaimer)
