@@ -1,4 +1,4 @@
-### Astra - Legal Documentation
+### Astra Prime - Legal Documentation
 
 [Disclaimer](wiki/Disclaimer)
 
