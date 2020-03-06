@@ -17,7 +17,11 @@ The app does use third party services that may collect information used to ident
 Link to privacy policy of third party service providers used by the app
 
 [Google Play Services](https://www.google.com/policies/privacy/)
+
 [Admob](https://support.google.com/admob/answer/6128543?hl=en)
+
+[Apple Game Center](https://www.apple.com/legal/internet-services/itunes/gamecenter/)
+
 
 Log Data
 
