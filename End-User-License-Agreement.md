@@ -1,4 +1,4 @@
-    By downloading any application from Prem Pixel Studios or Google™ (here after referered to as “The Company”), installing or using this application or any portion thereof (“Application”), you agree to the following terms and conditions (the “Terms and Conditions”).
+    By downloading any application from Prem Pixel Studios or Google™ or Apple™ (here after referered to as “The Company”), installing or using this application or any portion thereof (“Application”), you agree to the following terms and conditions (the “Terms and Conditions”).
 
     1. USE OF APPLICATION
     a. The Company grants you the non-exclusive, non-transferable, limited right and license to install and use this Application solely and exclusively for your personal use.
