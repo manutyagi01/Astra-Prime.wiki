@@ -22,6 +22,8 @@ Link to privacy policy of third party service providers used by the app
 
 [Apple Game Center](https://www.apple.com/legal/internet-services/itunes/gamecenter/)
 
+[GameAnalytics](https://gameanalytics.com/privacy)
+
 
 Log Data
 
